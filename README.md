@@ -1,0 +1,1 @@
+测试git功能以及docker容器的Python环境`git clone`之后是否可以正常运行
